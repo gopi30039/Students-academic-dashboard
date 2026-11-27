@@ -1,30 +1,48 @@
-STUDENT ACADEMIC DASHBOARD – MINI PROJECT
+STUDENT ACADEMIC DASHBOARD 🎓
 
-Files:
-- index.html : website structure
-- style.css  : design and responsive layout
-- script.js  : navigation and assignment interactions
+Project Description
 
-HOW TO USE:
-1. Extract this ZIP file.
-2. Open the extracted folder.
-3. Double-click index.html to preview in Chrome.
+Student Academic Dashboard is a simple and responsive website designed to help students manage their academic activities easily.
 
-HOW TO PUBLISH WITH NETLIFY:
-1. Visit https://app.netlify.com/drop in Chrome.
-2. Sign in or create a Netlify account.
-3. Extract the ZIP on your phone/computer first.
-4. Upload/drag the extracted folder (the folder containing index.html, style.css and script.js) to the Netlify Drop area.
-5. Wait for deployment. Netlify will show your live website URL.
-6. Copy that URL and paste it into the spreadsheet column named "website/output link".
+It provides important academic information such as attendance, courses, assignments, examination results, and class timetable in one place.
 
-HOW TO ADD GITHUB LINK:
-1. Visit https://github.com and sign in.
-2. Create a new public repository, e.g. student-academic-dashboard.
-3. Choose Add file > Upload files.
-4. Upload index.html, style.css, script.js and README.txt (or upload the extracted files).
-5. Click Commit changes.
-6. Copy the repository URL and paste it into the spreadsheet column named "GITHUB LINK".
+Features
 
-IMPORTANT:
-This is a front-end college demo with sample student details, marks, attendance and timetable. Replace the sample information with approved details before submission. It does not connect to a real college database or provide real student login/security.
+- Student Dashboard
+- Course Details
+- Attendance Details
+- Assignment Management
+- Examination Results
+- Weekly Timetable
+- Responsive Design
+- Easy Navigation
+
+Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+
+Project Modules
+
+1. Overview
+2. My Courses
+3. Attendance
+4. Assignments
+5. Exam Results
+6. Timetable
+
+How to Run
+
+1. Download the project files.
+2. Open the project folder.
+3. Open index.html in Google Chrome.
+4. Explore the dashboard features.
+
+Project Purpose
+
+The main purpose of this project is to provide students with an easy platform to view and manage their academic information.
+
+Conclusion
+
+Student Academic Dashboard helps students organize their academic activities in a simple and user-friendly way.
